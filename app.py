@@ -50,7 +50,7 @@ with tab_nueva:
         with c5:
             variedad = st.text_input("Variedad", placeholder="Ej. Tempranillo")
         with c6:
-            volumen_hl = st.number_input("Volumen (hL)", min_value=0.0, step=1.0, format="%.2f")
+            volumen_hl = st.number_input("Volumen (hL)", min_value=0.0, step=1.0, format="%d")
 
         c7, c8 = st.columns([2, 1])
         with c7:
