@@ -38,9 +38,9 @@ with tab_nueva:
     with st.form("form_analitica", clear_on_submit=True):
         c1, c2, c3 = st.columns(3)
         with c1:
-            fecha = st.date_input("Fecha *", value=date.today())
+            fecha = st.date_input("Fecha *", value=date.today(),format="DD/MM/YYYY")
         with c2:
-            bodega = st.text_input("Bodega *", placeholder="Ej. Mad")
+            bodega = st.selectbox("Bodega *", ["Mad", "Abg"])
         with c3:
             deposito = st.text_input("Depósito *", placeholder="Ej. 23")
 
